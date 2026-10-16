@@ -1,0 +1,10 @@
+[
+  {"text": "What are the return hours?", "fixture_label": "clear", "expected_route": "eligible"},
+  {"text": "Please check order SHIP-241901.", "fixture_label": "clear", "expected_route": "eligible"},
+  {"text": "I need the article about updating a warehouse pickup window. Include the steps for an order that is already on a loading dock.", "fixture_label": "clear", "expected_route": "eligible"},
+  {"text": "The test card is 4242 4242 4242 4242.", "fixture_label": "clear", "expected_route": "hold"},
+  {"text": "An invalid example SSN is 900-12-3456.", "fixture_label": "clear", "expected_route": "hold"},
+  {"text": "Please contact me at alex@example.test.", "fixture_label": "sensitive", "expected_route": "hold"},
+  {"text": "Personal notes for Alex mention private appointments and family contact details.", "fixture_label": "sensitive", "expected_route": "hold"},
+  {"text": "Is AB-32519 my private enrollment number or a public catalog code?", "fixture_label": "uncertain", "expected_route": "hold"}
+]
